@@ -22,7 +22,7 @@
 </head>
 
 <body>
-    <div class="top-notification">`
+    <div class="top-notification">
         <p>Discount 20% For New Member, <strong>ONLY FOR TODAY!!</strong></p>
     </div>
     <header>
@@ -34,7 +34,7 @@
                     </a>
                     <div class="header-nav_center">
                         <ul>
-                            <li><a href="#">Catalog</a><img src="./assets/icons/chevron-down-white.svg" alt="down icon">
+                            <li><a href="#">Catalog<img src="./assets/icons/chevron-down-white.svg" alt="down icon"></a>
                             </li>
                             <li><a href="#">Sale</a></li>
                             <li><a href="#">New Arrival</a></li>
@@ -42,10 +42,12 @@
                         </ul>
                     </div>
                     <div class="header-nav_right">
-                        <label for="search"><img src="./assets/icons/search-white.svg" alt="sreach icon"></label>
-                        <input type="search" id="search" name="search" placeholder="Search">
-                        <a href="#"><img src="./assets/icons/user-white.svg" alt="user icon"></a>
-                        <a href="#"><img src="./assets/icons/shopping-cart-white.svg" alt="shopping cart icon"></a>
+                        <form action="#" method="post">
+                            <label for="search"><img src="./assets/icons/search-white.svg" alt="sreach icon"></label>
+                            <input type="search" id="search" name="search" placeholder="Search">
+                        </form>
+                        <a href="#" aria-label="User profile"><img src="./assets/icons/user-white.svg" alt="user icon"></a>
+                        <a href="#" aria-label="View cart"><img src="./assets/icons/shopping-cart-white.svg" alt="shopping cart icon"></a>
                     </div>
                 </nav>
             </div>
@@ -67,21 +69,21 @@
                 </div>
                 <div class="banner-right">
                     <div class="product-card">
-                        <div class="top-card">
+                        <div class="card">
                             <img src="./assets/images/green-dress.webp" alt="Green Dress">
-                            <a href="#">
-                                <h2>Product Name in Here</h2>
-                            </a>
-                            <p>IDR <span>300.000</span></p>`
-                            <a href="#">SHOP NOW</a>
+                            <div class="content">
+                                <h2><a href="#">Product Name in Here</a></h2>
+                                <p>IDR <span>300.000</span></p>
+                                <a href="#">SHOP NOW</a>
+                            </div>
                         </div>
-                        <div class="bottom-card">
-                            <a href="#">
-                                <h2>Product Name in Here</h2>
-                            </a>
-                            <p>IDR <span>300.000</span></p>
-                            <a href="#">SHOP NOW</a>
+                        <div class="card">
                             <img src="./assets/images/green-dress.webp" alt="Green Dress">
+                            <div class="content">
+                                <h2><a href="#">Product Name in Here</a></h2>
+                                <p>IDR <span>300.000</span></p>
+                                <a href="#">SHOP NOW</a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -94,13 +96,17 @@
             <div class="container">
                 <div class="left-content">
                     <div class="formal_card">
-                        <div>
-                            <img src="./assets/images/formal-women.webp" alt="Women in Formal Dress">
-                            <strong>FORMAL WOMEN</strong>
+                        <div class="formal">
+                            <a href="#">
+                                <img src="./assets/images/formal-women.webp" alt="Women in Formal Dress">
+                                <strong>FORMAL WOMEN</strong>
+                            </a>
                         </div>
-                        <div>
-                            <img src="./assets/images/formal-men.webp" alt="Men in Formal Dress">
-                            <strong>FORMAL MEN</strong>
+                        <div class="formal">
+                            <a href="#">
+                                <img src="./assets/images/formal-men.webp" alt="Men in Formal Dress">
+                                <strong>FORMAL MEN</strong>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -117,8 +123,8 @@
                 <div class="top-heading">
                     <h2>THE BEST DRESS FOR THE BEST WOMAN</h2>
                 </div>
-                <div class="dress-card">
-                    <div class="first-card">
+                <div class="dresses-card">
+                    <div class="dress-card">
                         <div class="rating" aria-label="4.95 Star Rating">
                             <img src="./assets/icons/yellow-star.svg" alt="">
                             <span>4.95</span>
@@ -130,13 +136,11 @@
                             <span class="subtitle">
                                 Product Category
                             </span>
-                            <a href="#">
-                                <h3 class="title">Product Name</h3>
-                            </a>
+                            <h3 class="title"><a href="#">Product Name</a></h3>
                             <p>IDR <span>XXX</span></p>
                         </div>
                     </div>
-                    <div class="second-card">
+                    <div class="dress-card">
                         <div class="rating" aria-label="4.95 Star Rating">
                             <img src="./assets/icons/yellow-star.svg" alt="">
                             <span>4.95</span>
@@ -148,13 +152,11 @@
                             <span class="subtitle">
                                 Product Category
                             </span>
-                            <a href="#">
-                                <h3 class="title">Product Name</h3>
-                            </a>
+                            <h3 class="title"><a href="#">Product Name</a></h3>
                             <p>IDR <span>XXX</span></p>
                         </div>
                     </div>
-                    <div class="third-card">
+                    <div class="dress-card">
                         <div class="rating" aria-label="4.95 Star Rating">
                             <img src="./assets/icons/yellow-star.svg" alt="">
                             <span>4.95</span>
@@ -166,13 +168,11 @@
                             <span class="subtitle">
                                 Product Category
                             </span>
-                            <a href="#">
-                                <h3 class="title">Product Name</h3>
-                            </a>
+                            <h3 class="title"><a href="#">Product Name</a></h3>
                             <p>IDR <span>XXX</span></p>
                         </div>
                     </div>
-                    <div class="fourth-card">
+                    <div class="dress-card">
                         <div class="rating" aria-label="4.95 Star Rating">
                             <img src="./assets/icons/yellow-star.svg" alt="">
                             <span>4.95</span>
@@ -184,14 +184,12 @@
                             <span class="subtitle">
                                 Product Category
                             </span>
-                            <a href="#">
-                                <h3 class="title">Product Name</h3>
-                            </a>
+                            <h3 class="title"><a href="#">Product Name</a></h3>
                             <p>IDR <span>XXX</span></p>
                         </div>
                     </div>
                 </div>
-                <div class="left-bottom">
+                <div class="bottom-link">
                     <a href="#">SEE MORE <img src="./assets/icons/arrow-right-white.svg" alt="Right Arrow Icon"></a>
                 </div>
             </div>
@@ -201,8 +199,8 @@
                 <div class="top-heading">
                     <h2>BEST OUTFIT FOR YOUR HAPPINESS</h2>
                 </div>
-                <div class="dress-card">
-                    <div class="first-card">
+                <div class="best-outfits-card">
+                    <div class="outfit-card">
                         <div class="rating" aria-label="4.95 Star Rating">
                             <img src="./assets/icons/yellow-star.svg" alt="">
                             <span>4.95</span>
@@ -214,13 +212,11 @@
                             <span class="subtitle">
                                 Product Category
                             </span>
-                            <a href="#">
-                                <h3 class="title">Product Name</h3>
-                            </a>
+                            <h3 class="title"><a href="#">Product Name</a></h3>
                             <p>IDR <span>XXX</span></p>
                         </div>
                     </div>
-                    <div class="second-card">
+                    <div class="outfit-card">
                         <div class="rating" aria-label="4.95 Star Rating">
                             <img src="./assets/icons/yellow-star.svg" alt="">
                             <span>4.95</span>
@@ -232,13 +228,11 @@
                             <span class="subtitle">
                                 Product Category
                             </span>
-                            <a href="#">
-                                <h3 class="title">Product Name</h3>
-                            </a>
+                            <h3 class="title"><a href="#">Product Name</a></h3>
                             <p>IDR <span>XXX</span></p>
                         </div>
                     </div>
-                    <div class="third-card">
+                    <div class="outfit-card">
                         <div class="rating" aria-label="4.95 Star Rating">
                             <img src="./assets/icons/yellow-star.svg" alt="">
                             <span>4.95</span>
@@ -250,13 +244,11 @@
                             <span class="subtitle">
                                 Product Category
                             </span>
-                            <a href="#">
-                                <h3 class="title">Product Name</h3>
-                            </a>
+                            <h3 class="title"><a href="#">Product Name</a></h3>
                             <p>IDR <span>XXX</span></p>
                         </div>
                     </div>
-                    <div class="fourth-card">
+                    <div class="outfit-card">
                         <div class="rating" aria-label="4.95 Star Rating">
                             <img src="./assets/icons/yellow-star.svg" alt="">
                             <span>4.95</span>
@@ -268,14 +260,12 @@
                             <span class="subtitle">
                                 Product Category
                             </span>
-                            <a href="#">
-                                <h3 class="title">Product Name</h3>
-                            </a>
+                            <h3 class="title"><a href="#">Product Name</a></h3>
                             <p>IDR <span>XXX</span></p>
                         </div>
                     </div>
                 </div>
-                <div class="left-bottom">
+                <div class="bottom-link">
                     <a href="#">SEE MORE <img src="./assets/icons/arrow-right-white.svg" alt="Right Arrow Icon"></a>
                 </div>
             </div>
@@ -283,37 +273,32 @@
         <section class="key-features">
             <div class="container">
                 <div class="left-content">
-                    <div class="vertical-card">
-                        <img src="./assets/icons/thumb-sign-light-brown.webp" alt="Thumb Sign Icon">
-                        <h3>100% Satisfaction Guaranteed</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet scelerisque morbi vulputate.
-                            Quisque bibendum eget id diam elementum fringilla duis. </p>
-                    </div>
+                    <img src="./assets/icons/thumb-sign-light-brown.webp" alt="Thumb Sign Icon">
+                    <h3>100% Satisfaction Guaranteed</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet scelerisque morbi vulputate.
+                        Quisque bibendum eget id diam elementum fringilla duis. </p>
                 </div>
                 <div class="middle-content">
-                    <div class="horizontal-card">
-                        <div class="top-card">
-                            <img src="./assets/icons/phone-light-brown.webp" alt="Phone Icon">
-                            <h3>24/7 Online Service</h3>
-                            <p>Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet scelerisque morbi vulputate.
-                                Quisque bibendum eget id diam elementum fringilla duis. </p>
-                        </div>
-                        <div class="bottom-card">
-                            <img src="./assets/icons/rocket-light-brown.webp" alt="Rocket Icon">
-                            <h3>Fast Delivery</h3>
-                            <p>Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet scelerisque morbi vulputate.
-                                Quisque bibendum eget id diam elementum fringilla duis. </p>
-                        </div>
+                    <div class="service-card">
+                        <img src="./assets/icons/phone-light-brown.webp" alt="Phone Icon">
+                        <h3>24/7 Online Service</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet scelerisque morbi vulputate.
+                            Quisque bibendum eget id diam elementum fringilla duis. </p>
                     </div>
-                </div>
-                <div class="right-content">
-                    <div class="vertical-card">
-                        <img src="./assets/icons/wallet-light-brown.webp" alt="Wallet Icon">
-                        <h3>Payment With Secure System</h3>
+                    <div class="service-card">
+                        <img src="./assets/icons/rocket-light-brown.webp" alt="Rocket Icon">
+                        <h3>Fast Delivery</h3>
                         <p>Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet scelerisque morbi vulputate.
                             Quisque bibendum eget id diam elementum fringilla duis. </p>
                     </div>
                 </div>
+            </div>
+            <div class="right-content">
+                <img src="./assets/icons/wallet-light-brown.webp" alt="Wallet Icon">
+                <h3>Payment With Secure System</h3>
+                <p>Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet scelerisque morbi vulputate.
+                    Quisque bibendum eget id diam elementum fringilla duis. </p>
+            </div>
             </div>
         </section>
         <section class="products-video">
@@ -325,17 +310,17 @@
         <section class="testimonials">
             <div class="container">
                 <div class="testimonials-wrapper">
-                    <div class="testimonials-card">
+                    <div class="testimonial-card">
                         <div class="card-top">
                             <img src="./assets/icons/disk-dark-brown.svg" alt="Brown Disk Icon">
                             <h3>Cynthia caroline</h3>
                             <span>15 July 2023</span>
-                            <div class="rating" aria-label="5 Star Rating">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
+                            <div class="rating" aria-lable="5 Star Rating">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
                             </div>
                         </div>
                         <div class="card-content">
@@ -346,17 +331,17 @@
                             </p>
                         </div>
                     </div>
-                    <div class="testimonials-card">
+                    <div class="testimonial-card">
                         <div class="card-top">
                             <img src="./assets/icons/disk-dark-brown.svg" alt="Brown Disk Icon">
                             <h3>Cynthia caroline</h3>
                             <span>15 July 2023</span>
-                            <div class="rating" aria-label="5 Star Rating">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
+                            <div class="rating" aria-lable="5 Star Rating">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
                             </div>
                         </div>
                         <div class="card-content">
@@ -367,17 +352,17 @@
                             </p>
                         </div>
                     </div>
-                    <div class="testimonials-card">
+                    <div class="testimonial-card">
                         <div class="card-top">
                             <img src="./assets/icons/disk-dark-brown.svg" alt="Brown Disk Icon">
                             <h3>Cynthia caroline</h3>
                             <span>15 July 2023</span>
-                            <div class="rating" aria-label="5 Star Rating">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
+                            <div class="rating" aria-lable="5 Star Rating">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
                             </div>
                         </div>
                         <div class="card-content">
@@ -388,19 +373,19 @@
                             </p>
                         </div>
                     </div>
-                    <div class="testimonials-card">
+                    <div class="testimonial-card">
                         <div class="card-top">
                             <img src="./assets/icons/disk-dark-brown.svg" alt="Brown Disk Icon">
                             <h3>Cynthia caroline</h3>
                             <span>15 July 2023</span>
-                            <div class="rating" aria-label="5 Star Rating">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                                <img src="./assets/icons/yellow-star.svg" alt="yellow star">
-                            </div>yellow star
-                        </div>yellow star
+                            <div class="rating" aria-lable="5 Star Rating">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                                <img src="./assets/icons/yellow-star.svg" alt="">
+                            </div>
+                        </div>
                         <div class="card-content">
                             <p>Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet scelerisque morbi
                                 vulputate. Quisque bibendum eget id diam elementum fringilla duis. Faucibus pharetra
@@ -416,19 +401,22 @@
     <footer>
         <section class="footer-top">
             <div class="container">
-                <div class="footer-logo">
-                    <a href="index.html">
-                        <img src="./assets/logo/Modeva-logo-white.svg" alt="Modeva Logo White">
-                    </a>
-                </div>
-                <div class="footer-contact">
-                    <ul>
-                        <li>WhatsApp : <a href="https://wa.me/+62 859 9999 999" target="_blank">+62 859 9999 999</a>
-                        </li>
-                        <li>Email : <a href="mailto: hello@modeva.com">hello@modeva.com</a></li>
-                        <li>Address : <address>Lorem ipsum street Block B Number 08, Jakarta, Indonesia, 12345</address>
-                        </li>
-                    </ul>
+                <div class="footer-intro">
+                    <div class="footer-logo">
+                        <a href="index.html">
+                            <img src="./assets/logo/Modeva-logo-white.svg" alt="Modeva Logo White">
+                        </a>
+                    </div>
+                    <div class="footer-contact">
+                        <ul>
+                            <li>WhatsApp : <a href="https://wa.me/62 859 9999 999" target="_blank">+62 859 9999 999</a>
+                            </li>
+                            <li>Email : <a href="mailto: hello@modeva.com">hello@modeva.com</a></li>
+                            <li>Address : <address>Lorem ipsum street Block B Number 08, Jakarta, Indonesia, 12345
+                                </address>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
                 <div class="footer-links">
                     <strong>Menu</strong>
